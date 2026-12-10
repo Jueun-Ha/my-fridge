@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>My Fridge | 로그인</title>
+  <style>
+    body {
+      background: #F4F7FA;
+      font-family: Arial, sans-serif;
+      color: #263746;
+    }
+
+    .login-box {
+      width: 320px;
+      margin: 150px auto;
+      padding: 40px;
+      background: white;
+      border: 2px solid #C3D3E3;
+      border-radius: 20px;
+      text-align: center;
+    }
+
+    input, button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 12px;
+      box-sizing: border-box;
+      border: 1px solid #DCE4EC;
+      border-radius: 8px;
+    }
+
+    button {
+      background: #4B657D;
+      color: white;
+      cursor: pointer;
+    }
+
+    .test-info {
+      margin-top: 24px;
+      font-size: 13px;
+      color: #657789;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-box">
+    <h1>MY FRIDGE</h1>
+    <p>나의 냉장고 관리 서비스</p>
+
+    <form action="/login" method="POST">
+      <input type="text" name="username"
+             placeholder="아이디" required>
+
+      <input type="password" name="password"
+             placeholder="비밀번호" required>
+
+      <button type="submit">로그인</button>
+    </form>
+
+    <div class="test-info">
+      <p>테스트 계정: test / test1234</p>
+      <p>관리자 테스트 계정: admin / admin1234</p>
+    </div>
+  </div>
+
+</body>
+</html>
