@@ -407,7 +407,7 @@ async function initialize() {
 
 document.body.inert = true;
 
-initialize().catch(function () {
+initialize().catch(function (error) {
   alert("오류:" + error.message);
 });
 
