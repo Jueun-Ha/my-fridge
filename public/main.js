@@ -408,6 +408,7 @@ async function initialize() {
 document.body.inert = true;
 
 initialize().catch(function (error) {
+  console.error(error);
   alert("오류:" + error.message);
 });
 
